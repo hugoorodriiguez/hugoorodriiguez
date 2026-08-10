@@ -14,7 +14,7 @@
 
 ## About
 
-Software engineer with a backend/TypeScript background, currently deepening into Artificial Intelligence and Machine Learning through a Master's degree in AI & Big Data. Comfortable owning a problem end-to-end: from data exploration and modeling to writing deployment-ready, well-structured code.
+Software Engineer with a backend/TypeScript background, holding a Master's degree in Artificial Intelligence & Big Data. Comfortable owning a problem end-to-end: from data exploration and modeling to writing deployment-ready, well-structured code.
 
 ## Featured project
 
@@ -43,4 +43,4 @@ Predicts the State of Health (SOH) of EV lithium-ion batteries from physicochemi
 
 ## Currently
 
-Completing a Master's degree in Artificial Intelligence & Big Data, applying it to real-world regression and time-series problems.
+Working as a Software Engineer, applying my AI & Big Data background to real-world problems.
